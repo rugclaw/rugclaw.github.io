@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050608">
+<meta name="description" content="RugClaw. CyberRug Systems.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>RugClaw | CyberRug Systems</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23090a0d'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%235b1019'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23df2634'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;background:#050608;color:#e8ebee;font-family:Arial,Helvetica,sans-serif}
+body{margin:0}
+.frame{isolation:isolate;position:relative;display:grid;align-items:center;min-block-size:100svh;overflow:hidden;background:radial-gradient(ellipse at 68% 66%,#220a10 0%,transparent 52%),radial-gradient(ellipse at 12% 27%,#15191e,transparent 58%),#050608}
+.frame::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(163deg,transparent 0 9px,#e6ebf002 10px 11px),linear-gradient(110deg,transparent 0 17%,#909aa30b 17.1%,transparent 17.3% 35%,#909aa30a 35.1%,transparent 35.3%);z-index:0}
+.frame::after{content:"";position:absolute;inset:clamp(12px,1.8vw,33px);border:1px solid #aeb8c529;clip-path:polygon(0 0,17% 0,17% 1%,83% 1%,83% 0,100% 0,100% 100%,83% 100%,83% 99%,17% 99%,17% 100%,0 100%);pointer-events:none;z-index:3}
+.art{position:absolute;width:min(72vw,1110px);aspect-ratio:1;right:3%;bottom:max(-9vw,-140px);margin:0;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.art img{width:100%;height:100%;display:block;object-fit:contain;mask-image:linear-gradient(to bottom,#000 87%,transparent)}
+.brand{position:relative;z-index:2;margin-inline-start: clamp(36px,8vw,160px);margin-block-start:13vh;width:max-content;max-width:calc(100% - 72px)}
+.brand::before{content:"";display:block;width:clamp(32px,3.8vw,67px);height:2px;margin-bottom:clamp(16px,2.4vh,30px);background:#d02a3b;box-shadow:0 0 17px #e41839a6}
+h1{font-size:clamp(3.2rem,9.3vw,10rem);line-height:.83;letter-spacing:-.085em;font-weight:900;margin:0;padding-right:.09em;color:#eef0f3;text-shadow:0 .04em .38em #030407bd}
+@supports(background-clip:text){h1{background:linear-gradient(176deg,#f7f8fa 15%,#f0f3f5 38%,#b4bec5 72%,#7d8893 100%);background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 .028em .055em #0009)}}
+p{margin:clamp(14px,2.1vh,28px) 0 0;font-weight:700;font-size:clamp(.65rem,1.27vw,1.15rem);letter-spacing:.42em;color:#bec4cb;line-height:1.55}
+@media (min-width:761px) and (min-aspect-ratio: 17/10){.art{width:min(69vw,1100px,124vh);right:7%;bottom:-10vh}}
+@media (max-width:900px) and (orientation:portrait){
+  .frame{min-block-size:100svh;align-items:end;justify-items:center;background:radial-gradient(ellipse at 50% 43%,#250a10 0%,transparent 60%),#050608}
+  .art{width:clamp(315px,min(113vw,78svh),820px);right:auto;left:50%;bottom:auto;top:max(calc(env(safe-area-inset-top) + 10px),8svh);transform:translateX(-50%);mask-image:linear-gradient(#000 73%,transparent 96%)}
+  .brand{text-align:center;margin:0 0 max(calc(env(safe-area-inset-bottom) + 35px),12svh);max-width:calc(100% - 48px)}
+  .brand::before{margin-inline:auto}
+  h1{font-size:clamp(3rem,15.2vw,7.2rem)}
+  p{font-size:clamp(.64rem,2.9vw,.97rem);letter-spacing:.32em}
+}
+@media (max-width:900px) and (orientation:portrait) and (max-height:590px){.art{top:3.5svh;width:108vw}.brand{margin-block-end:9svh}}
+@media (orientation:landscape) and (max-height:520px){.art{width:min(69vw,128svh);right:5%;bottom:-13svh}.brand{margin-block-start:7svh}h1{font-size:clamp(2.7rem,10.5vw,7.5rem)}}
+</style>
+</head>
+<body>
+<main class="frame">
+<figure class="art"><img src="otter.webp" width="840" height="840" alt="The original RugClaw cybernetic otter, with a red mechanical eye" fetchpriority="high"></figure>
+<div class="brand"><h1>RUGCLAW</h1><p>CYBERRUG SYSTEMS</p></div>
+</main>
+</body>
+</html>
